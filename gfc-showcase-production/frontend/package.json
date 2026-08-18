@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "GFC Showcase - Next.js Frontend",
   "private": true,
+  "license": "UNLICENSED",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

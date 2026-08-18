@@ -1,5 +1,7 @@
 # GFC Showcase
 
+![License](https://img.shields.io/badge/license-Proprietary-red.svg) ![Status](https://img.shields.io/badge/status-Private-critical.svg)
+
 **A premium, scroll-driven e-commerce showcase for GFC's home appliance lineup** — ceiling fans, pedestal & bracket fans, air coolers, washing machines, dryers, air purifiers, and geysers.
 
 The project is built as a three-tier application: a **Next.js 14** storefront with cinematic GSAP-powered product experiences, an **Express** caching/proxy middleware layer, and a **Django REST Framework** backend that serves as the single source of truth for product, contact, and newsletter data.
@@ -157,4 +159,6 @@ A GitHub Actions workflow (`.github/workflows/release-zip.yml`) packages the pro
 
 ## 📝 License
 
-This project is provided as-is for showcase and educational purposes.
+**Copyright © 2026 GFC South Punjab Distribution. All Rights Reserved.**
+
+This is proprietary, closed-source software developed as the official website for GFC South Punjab Distribution. No part of this repository — including source code, design, and content — may be copied, modified, distributed, or reused without prior written permission from the copyright holder. See [LICENSE](LICENSE) for full terms.
