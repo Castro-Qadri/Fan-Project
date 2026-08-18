@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
 import ProductCard from './ProductCard';
 import apiClient from '@/lib/api';
 
@@ -95,9 +96,9 @@ export default function FeaturedProducts() {
         {/* View All Button */}
         {!loading && !error && products.length > 0 && (
           <div className="text-center mt-16">
-            <button className="btn-primary text-lg px-10 py-4">
+            <Link href="/products" className="btn-primary text-lg px-10 py-4 inline-flex items-center justify-center">
               View All Products
-            </button>
+            </Link>
           </div>
         )}
       </div>

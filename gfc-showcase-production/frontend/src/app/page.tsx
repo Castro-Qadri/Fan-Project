@@ -171,9 +171,9 @@ export default function Home() {
             </div>
           </Link>
           <div className="flex items-center gap-6">
-            <Link href="/experience/fans" className="hover:text-gfc-300 transition-colors text-sm sm:text-base">Fans</Link>
-            <Link href="/experience/coolers" className="hover:text-gfc-300 transition-colors text-sm sm:text-base">Coolers</Link>
-            <Link href="/experience/washing-machines" className="hover:text-gfc-300 transition-colors text-sm sm:text-base">Washers</Link>
+            <Link href="/experience/fans" className="gfc-interactive-link text-sm sm:text-base">Fans</Link>
+            <Link href="/experience/coolers" className="gfc-interactive-link text-sm sm:text-base">Coolers</Link>
+            <Link href="/experience/washing-machines" className="gfc-interactive-link text-sm sm:text-base">Washers</Link>
             <Link href="/products" className="gfc-gradient-bg text-black px-4 py-2 rounded-lg font-semibold hover:scale-105 transition-all text-sm sm:text-base">
               Shop All
             </Link>
@@ -242,7 +242,7 @@ export default function Home() {
             </Link>
             <Link 
               href="/products" 
-              className="border-2 border-white/20 text-white px-8 py-3 rounded-xl font-bold text-base sm:text-lg hover:bg-white/5 transition-colors"
+              className="btn-secondary text-base sm:text-lg px-8 py-3"
             >
               View All Products
             </Link>
@@ -451,7 +451,7 @@ export default function Home() {
             <Link href="/experience/fans" className="gfc-gradient-bg text-black px-10 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-all shadow-lg shadow-gfc-500/25">
               Start with Fans
             </Link>
-            <Link href="/products" className="border-2 border-white/20 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/5 transition-colors">
+            <Link href="/products" className="btn-secondary text-lg px-10 py-4">
               View All Products
             </Link>
           </div>
@@ -496,9 +496,9 @@ export default function Home() {
             <div>
               <h4 className="font-bold text-lg mb-4">Experiences</h4>
               <ul className="space-y-2">
-                <li><Link href="/experience/fans" className="text-gray-400 hover:text-gfc-300 transition-colors">Fans Experience</Link></li>
-                <li><Link href="/experience/coolers" className="text-gray-400 hover:text-gfc-300 transition-colors">Coolers Experience</Link></li>
-                <li><Link href="/experience/washing-machines" className="text-gray-400 hover:text-gfc-300 transition-colors">Washers Experience</Link></li>
+                <li><Link href="/experience/fans" className="gfc-interactive-link text-gray-400">Fans Experience</Link></li>
+                <li><Link href="/experience/coolers" className="gfc-interactive-link text-gray-400">Coolers Experience</Link></li>
+                <li><Link href="/experience/washing-machines" className="gfc-interactive-link text-gray-400">Washers Experience</Link></li>
                 <li><Link href="/products" className="text-gray-400 hover:text-white transition-colors">All Products</Link></li>
               </ul>
             </div>
@@ -511,10 +511,10 @@ export default function Home() {
                 <li>Block-MB, Phase-6C, DHA</li>
                 <li>Lahore, Pakistan</li>
                 <li className="pt-2">
-                  <a href="tel:+924237132812" className="hover:text-gfc-300 transition-colors">+92-42-37132812</a>
+                  <a href="tel:+924237132812" className="gfc-interactive-link text-gray-400">+92-42-37132812</a>
                 </li>
                 <li>
-                  <a href="mailto:gfc@gfcfan.com" className="hover:text-gfc-300 transition-colors">gfc@gfcfan.com</a>
+                  <a href="mailto:gfc@gfcfan.com" className="gfc-interactive-link text-gray-400">gfc@gfcfan.com</a>
                 </li>
               </ul>
             </div>

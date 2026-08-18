@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect } from 'react';
+import Link from 'next/link';
 import { titleLetterAnimation } from '@/lib/animations';
 
 export default function Hero() {
@@ -32,13 +33,13 @@ export default function Hero() {
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6 animate-fade-in" style={{ animationDelay: '0.9s' }}>
-          <button className="btn-primary text-lg px-10 py-4 relative group overflow-hidden">
+          <Link href="/products" className="btn-primary text-lg px-10 py-4 relative group overflow-hidden inline-flex items-center justify-center">
             <span className="relative z-10">Explore Products</span>
             <div className="absolute inset-0 bg-gold-dark scale-x-0 group-hover:scale-x-100 transition-transform origin-left" />
-          </button>
-          <button className="btn-secondary text-lg px-10 py-4">
+          </Link>
+          <Link href="/#categories" className="btn-secondary text-lg px-10 py-4 inline-flex items-center justify-center">
             View Categories
-          </button>
+          </Link>
         </div>
 
         {/* Scroll Indicator */}

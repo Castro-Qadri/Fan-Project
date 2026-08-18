@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
-import { Inter } from "next/font/google";
+import { Manrope, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const bodyFont = Manrope({ subsets: ["latin"], variable: "--font-body" });
+const headingFont = Space_Grotesk({ subsets: ["latin"], variable: "--font-heading" });
 
 export const metadata = {
   title: "GFC Showcase | Premium Home Appliances",
@@ -17,7 +18,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} antialiased`}>{children}</body>
+      <body className={`${bodyFont.variable} ${headingFont.variable} antialiased`}>
+        {children}
+      </body>
     </html>
   );
 }

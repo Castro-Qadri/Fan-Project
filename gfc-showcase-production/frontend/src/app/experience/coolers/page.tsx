@@ -221,9 +221,9 @@ export default function CoolersExperience() {
             <span className="font-bold text-lg hidden sm:block">GFC</span>
           </Link>
           <div className="flex items-center gap-6">
-            <Link href="/experience/fans" className="hover:text-gfc-300 transition-colors">Fans</Link>
+            <Link href="/experience/fans" className="gfc-interactive-link">Fans</Link>
             <Link href="/experience/coolers" className="text-gfc-300 font-semibold">Coolers</Link>
-            <Link href="/experience/washing-machines" className="hover:text-gfc-300 transition-colors">Washers</Link>
+            <Link href="/experience/washing-machines" className="gfc-interactive-link">Washers</Link>
             <Link href="/products" className="gfc-gradient-bg text-black px-4 py-2 rounded-lg font-semibold hover:scale-105 transition-colors">
               Shop
             </Link>
@@ -306,9 +306,9 @@ export default function CoolersExperience() {
               </div>
 
               <div className="flex gap-4">
-                <button className="gfc-gradient-bg text-black px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-all">
+                <span className="gfc-gradient-bg text-black px-8 py-4 rounded-xl font-bold text-lg inline-flex items-center">
                   Rs. 32,900
-                </button>
+                </span>
                 <Link
                   href="/products/9"
                   className="border-2 border-gfc-500 text-gfc-500 px-8 py-4 rounded-xl font-bold text-lg hover:gfc-gradient-bg hover:text-black transition-all"

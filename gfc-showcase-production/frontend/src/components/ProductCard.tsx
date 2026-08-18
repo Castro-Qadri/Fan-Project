@@ -97,14 +97,9 @@ export default function ProductCard({ product }: ProductCardProps) {
                 <span className="text-xs text-gray-400">${product.price_usd}</span>
               )}
             </div>
-            <button
-              className="gfc-gradient-bg text-black px-4 py-2 rounded-lg font-semibold hover:scale-105 transition-all"
-              onClick={(e) => {
-                e.preventDefault();
-              }}
-            >
+            <span className="gfc-gradient-bg text-black px-4 py-2 rounded-lg font-semibold hover:scale-105 transition-all">
               View
-            </button>
+            </span>
           </div>
         </div>
       </div>

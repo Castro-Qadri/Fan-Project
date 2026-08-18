@@ -2,6 +2,13 @@
 const config = {
   reactStrictMode: true,
   swcMinify: true,
+  webpack: (webpackConfig, { dev }) => {
+    if (dev) {
+      webpackConfig.cache = false;
+    }
+
+    return webpackConfig;
+  },
   images: {
     domains: ["www.gfcfans.com", "gfcfans.com", "cdn.shopify.com"],
     remotePatterns: [

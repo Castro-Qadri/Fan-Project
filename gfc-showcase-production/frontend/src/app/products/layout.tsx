@@ -26,10 +26,10 @@ export default function ProductsLayout({
             </div>
           </Link>
           <div className="flex items-center gap-6">
-            <Link href="/experience/fans" className="hover:text-gfc-300 transition-colors text-sm sm:text-base">Fans</Link>
-            <Link href="/experience/coolers" className="hover:text-gfc-300 transition-colors text-sm sm:text-base">Coolers</Link>
-            <Link href="/experience/washing-machines" className="hover:text-gfc-300 transition-colors text-sm sm:text-base">Washers</Link>
-            <Link href="/" className="border border-white/20 text-white px-4 py-2 rounded-lg font-semibold hover:bg-white/5 transition-all text-sm sm:text-base">
+            <Link href="/experience/fans" className="gfc-interactive-link text-sm sm:text-base">Fans</Link>
+            <Link href="/experience/coolers" className="gfc-interactive-link text-sm sm:text-base">Coolers</Link>
+            <Link href="/experience/washing-machines" className="gfc-interactive-link text-sm sm:text-base">Washers</Link>
+            <Link href="/" className="gfc-interactive-link text-sm sm:text-base">
               Home
             </Link>
           </div>
@@ -45,8 +45,8 @@ export default function ProductsLayout({
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-gray-500 text-sm">© 2026 GFC Pakistan. All rights reserved.</p>
           <div className="flex gap-6">
-            <Link href="/" className="text-gray-500 hover:text-gfc-500 transition-colors">Home</Link>
-            <a href="https://www.gfcfans.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-gfc-500 transition-colors">Official Site</a>
+            <Link href="/" className="gfc-interactive-link text-gray-500">Home</Link>
+            <a href="https://www.gfcfans.com" target="_blank" rel="noopener noreferrer" className="gfc-interactive-link text-gray-500">Official Site</a>
           </div>
         </div>
       </footer>

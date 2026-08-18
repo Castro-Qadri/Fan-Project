@@ -365,7 +365,7 @@ export default function ProductDetail({ params }: { params: Params }) {
               </button>
               <button
                 onClick={handleContact}
-                className="flex-1 border border-white/20 text-white py-3 rounded-xl font-bold hover:bg-white/5 transition-colors"
+                className="flex-1 btn-secondary py-3"
               >
                 Contact for Inquiry
               </button>
